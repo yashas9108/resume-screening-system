@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Result</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Resume Screening Result</h1>
+
+<h2>Match Score: {{score}}%</h2>
+
+<h2>Status: {{status}}</h2>
+
+<a href="/">Check Another Resume</a>
+
+</div>
+
+</body>
+
+</html>
